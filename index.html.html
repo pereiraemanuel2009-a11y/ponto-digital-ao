@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ponto Digital Izumi Miyamura AO — design, documentos e suporte informático online em Angola.">
+<title>Ponto Digital Izumi Miyamura AO</title>
+<style>
+:root{--blue:#1264d8;--navy:#10233f;--pale:#eef5ff;--line:#dce7f5;--muted:#61718a;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f7faff;color:var(--navy)}
+header{background:linear-gradient(120deg,#fff 20%,#eaf3ff);border-bottom:1px solid var(--line)}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:14px;background:var(--blue);color:white;display:grid;place-items:center;font-weight:900;font-size:19px}
+.brand h1{font-size:19px;margin:0}.brand small{color:var(--muted)}
+.cart-pill{border:0;background:var(--blue);color:white;padding:12px 16px;border-radius:12px;font-weight:bold;cursor:pointer}
+.hero{padding:42px 0 48px;display:grid;grid-template-columns:1.4fr .8fr;gap:28px;align-items:center}
+.eyebrow{color:var(--blue);font-weight:bold;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:12px 0}
+.hero p{font-size:17px;color:var(--muted);line-height:1.6;max-width:620px}
+.hero-card{background:white;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 14px 35px #173d7010}
+.hero-card strong{font-size:18px}.hero-card li{margin:11px 0;color:var(--muted)}
+.primary{display:inline-block;background:var(--blue);color:white;text-decoration:none;padding:13px 18px;border-radius:12px;font-weight:bold;margin-top:8px}
+main{padding:28px 0 60px}.section-head{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:18px}
+.section-head h3{font-size:26px;margin:0}.section-head p{margin:6px 0 0;color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+input,select{border:1px solid var(--line);border-radius:11px;padding:12px 14px;background:white;font-size:15px}
+#search{flex:1;min-width:190px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);background:white;color:var(--navy);border-radius:99px;padding:9px 14px;cursor:pointer}
+.filter.active{background:var(--pale);border-color:var(--blue);color:var(--blue);font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;min-height:220px}
+.product .symbol{width:42px;height:42px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:21px}
+.product h4{margin:14px 0 7px;font-size:17px}.product p{color:var(--muted);font-size:14px;line-height:1.45;margin:0 0 16px;flex:1}
+.price-row{display:flex;justify-content:space-between;align-items:center;gap:8px}.price{font-weight:800;color:var(--blue)}
+.add{border:0;background:var(--navy);color:white;border-radius:10px;padding:10px 13px;cursor:pointer}
+.note{margin:22px 0;background:#fff8e7;border:1px solid #f3dfaa;color:#70551b;padding:14px 16px;border-radius:13px;font-size:13px;line-height:1.5}
+footer{background:#10233f;color:white;padding:30px 0}
+footer p{color:#c8d6e9;line-height:1.6}.contacts{display:flex;gap:10px;flex-wrap:wrap}
+.contacts a{color:white;text-decoration:none;border:1px solid #49617f;border-radius:10px;padding:10px 12px}
+.overlay{position:fixed;inset:0;background:#07162c88;display:none;justify-content:flex-end;z-index:5}
+.overlay.open{display:flex}.drawer{width:min(460px,100%);height:100%;background:white;padding:22px;overflow:auto}
+.drawer-head{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#edf3fb;border-radius:9px;padding:9px 12px;cursor:pointer}
+.cart-item{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cart-item small{display:block;color:var(--muted);margin-top:4px}
+.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid var(--line);background:white;border-radius:7px;padding:4px 9px;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-size:19px;font-weight:bold;padding:18px 0}
+.checkout{width:100%;border:0;background:#16a34a;color:white;padding:15px;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer}
+.empty{color:var(--muted);padding:28px 0;text-align:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.top{align-items:flex-start}.brand h1{font-size:16px}.section-head{display:block}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><div class="logo">PD</div><div><h1>Ponto Digital <span style="color:#1264d8">Izumi Miyamura</span> AO</h1><small>Sua loja digital de confiança</small></div></div>
+      <button class="cart-pill" onclick="openCart()">🛒 Carrinho (<span id="cartCount">0</span>)</button>
+    </div>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Atendimento online em Angola</div>
+        <h2>Tecnologia, criatividade e soluções digitais.</h2>
+        <p>Encomenda serviços de design, documentos e assistência informática. Escolhe os serviços, adiciona ao carrinho e envia o pedido pelo WhatsApp.</p>
+        <a class="primary" href="#catalogo">Explorar catálogo</a>
+      </div>
+      <div class="hero-card">
+        <strong>Como funciona?</strong>
+        <ol><li>Escolhe os serviços no catálogo.</li><li>Adiciona ao carrinho.</li><li>Envia o pedido pelo WhatsApp.</li><li>Confirma prazo e pagamento antes do início.</li></ol>
+      </div>
+    </section>
+  </div>
+</header>
+<main class="wrap" id="catalogo">
+  <div class="section-head"><div><h3>Catálogo de serviços</h3><p>Preços de lançamento em kwanzas (Kz).</p></div></div>
+  <div class="controls"><input id="search" type="search" placeholder="Pesquisar serviço..." oninput="renderProducts()"></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="products"></div>
+  <div class="note"><strong>Nota:</strong> Os preços são valores iniciais sugeridos. Serviços complexos, licenças oficiais e custos de terceiros podem exigir orçamento separado. A loja não vende software, filmes, músicas ou jogos pirateados; apenas produtos próprios ou devidamente licenciados.</div>
+</main>
+<footer><div class="wrap">
+  <h3>Ponto Digital Izumi Miyamura AO</h3>
+  <p>Atendimento online para clientes em todo o território angolano.<br>Facebook: Izumi Miyamura</p>
+  <div class="contacts">
+    <a href="https://wa.me/244936505314" target="_blank" rel="noopener">WhatsApp 936 505 314</a>
+    <a href="https://wa.me/244954885527" target="_blank" rel="noopener">WhatsApp 954 885 527</a>
+    <a href="https://wa.me/244944711349" target="_blank" rel="noopener">WhatsApp 944 711 349</a>
+  </div>
+  <p style="font-size:12px;margin-top:20px">© <span id="year"></span> Ponto Digital AO. Todos os direitos reservados.</p>
+</div></footer>
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeCart()">
+  <aside class="drawer">
+    <div class="drawer-head"><h3>O teu carrinho</h3><button class="close" onclick="closeCart()">Fechar ✕</button></div>
+    <div id="cartItems"></div>
+    <div class="total"><span>Total estimado</span><span id="total">0 Kz</span></div>
+    <label for="customerName">O teu nome (opcional)</label><input id="customerName" style="width:100%;margin:8px 0 14px" placeholder="Como te chamas?">
+    <label for="customerNote">Detalhes do pedido (opcional)</label><input id="customerNote" style="width:100%;margin:8px 0 14px" placeholder="Ex.: cores, texto, prazo...">
+    <label for="contact">Enviar pedido para</label>
+    <select id="contact" style="width:100%;margin:8px 0 14px">
+      <option value="244936505314">936 505 314</option>
+      <option value="244954885527">954 885 527</option>
+      <option value="244944711349">944 711 349</option>
+    </select>
+    <button class="checkout" onclick="checkout()">Enviar encomenda pelo WhatsApp</button>
+    <p style="font-size:12px;color:#61718a;line-height:1.5">O WhatsApp abrirá com a mensagem do pedido pronta para enviares. A encomenda só fica confirmada depois de combinares os detalhes com a loja.</p>
+  </aside>
+</div>
+<script>
+const products=[
+{id:1,name:"Panfleto simples",cat:"Design",price:3000,icon:"🎨",desc:"Design publicitário simples para divulgar o teu negócio."},
+{id:2,name:"Panfleto profissional",cat:"Design",price:5000,icon:"🖼️",desc:"Composição visual mais elaborada para promoção de produtos e serviços."},
+{id:3,name:"Cartaz publicitário",cat:"Design",price:4000,icon:"📣",desc:"Cartaz digital para redes sociais e divulgação."},
+{id:4,name:"Logótipo básico",cat:"Design",price:8000,icon:"✳️",desc:"Identidade visual inicial para pequeno negócio."},
+{id:5,name:"Convite digital",cat:"Design",price:2500,icon:"💌",desc:"Convite personalizado para partilhar por mensagem."},
+{id:6,name:"Pacote de 3 publicações",cat:"Design",price:7500,icon:"📱",desc:"Três artes para publicações nas redes sociais."},
+{id:7,name:"Currículo profissional",cat:"Documentos",price:2500,icon:"📄",desc:"Currículo organizado e pronto para enviar em PDF."},
+{id:8,name:"Carta de apresentação",cat:"Documentos",price:2000,icon:"✉️",desc:"Carta personalizada para acompanhar uma candidatura."},
+{id:9,name:"PowerPoint — 5 slides",cat:"Documentos",price:5000,icon:"📊",desc:"Apresentação clara e organizada com até cinco slides."},
+{id:10,name:"PowerPoint — 10 slides",cat:"Documentos",price:8000,icon:"📈",desc:"Apresentação com até dez slides."},
+{id:11,name:"Folha Excel básica",cat:"Documentos",price:4000,icon:"📗",desc:"Tabela ou folha de cálculo simples."},
+{id:12,name:"Formatação de documento",cat:"Documentos",price:2000,icon:"📝",desc:"Ajuste de títulos, margens, espaçamento e paginação."},
+{id:13,name:"Diagnóstico remoto de PC",cat:"Informática",price:2000,icon:"💻",desc:"Análise inicial por chamada ou partilha de ecrã."},
+{id:14,name:"Assistência remota — 30 min",cat:"Informática",price:3000,icon:"🛠️",desc:"Ajuda remota para problemas simples de computador."},
+{id:15,name:"Configuração de programas",cat:"Informática",price:3000,icon:"⚙️",desc:"Instalação e configuração de software legítimo fornecido pelo cliente."},
+{id:16,name:"Configuração de drivers",cat:"Informática",price:2500,icon:"🔧",desc:"Ajuda na configuração de controladores compatíveis."},
+{id:17,name:"Otimização de PC",cat:"Informática",price:4000,icon:"🚀",desc:"Verificação e ajustes básicos de desempenho."},
+{id:18,name:"Modelo de currículo",cat:"Produtos digitais",price:1500,icon:"📃",desc:"Modelo digital original e editável."},
+{id:19,name:"Modelo de panfleto editável",cat:"Produtos digitais",price:2000,icon:"🧩",desc:"Modelo original para personalizares."},
+{id:20,name:"Planner digital",cat:"Produtos digitais",price:1500,icon:"🗓️",desc:"Planeador digital original para organizar tarefas."},
+{id:21,name:"E-book original",cat:"Produtos digitais",price:2500,icon:"📚",desc:"Publicação digital própria ou distribuída com autorização."},
+{id:22,name:"Pack de 5 modelos editáveis",cat:"Produtos digitais",price:5000,icon:"🗂️",desc:"Conjunto de cinco modelos digitais originais."}
+];
+const categories=["Todos","Design","Documentos","Informática","Produtos digitais"];
+let active="Todos",cart={};
+const fmt=n=>new Intl.NumberFormat("pt-AO").format(n)+" Kz";
+function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="filter ${active===c?"active":""}" onclick="setCategory('${c}')">${c}</button>`).join("")}
+function setCategory(c){active=c;renderFilters();renderProducts()}
+function renderProducts(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const list=products.filter(p=>(active==="Todos"||p.cat===active)&&(p.name+" "+p.desc).toLowerCase().includes(q));
+ document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="symbol">${p.icon}</div><h4>${p.name}</h4><p>${p.desc}</p><div class="price-row"><span class="price">${fmt(p.price)}</span><button class="add" onclick="add(${p.id})">Adicionar +</button></div></article>`).join(""):`<p class="empty">Não encontrámos serviços com essa pesquisa.</p>`;
+}
+function add(id){cart[id]=(cart[id]||0)+1;updateCart()}
+function change(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];updateCart()}
+function updateCart(){
+ const count=Object.values(cart).reduce((a,b)=>a+b,0);
+ document.getElementById("cartCount").textContent=count;
+ const entries=Object.entries(cart);
+ document.getElementById("cartItems").innerHTML=entries.length?entries.map(([id,qty])=>{const p=products.find(x=>x.id==id);return `<div class="cart-item"><div><strong>${p.name}</strong><small>${fmt(p.price)} cada</small></div><div class="qty"><button onclick="change(${id},-1)">−</button>${qty}<button onclick="change(${id},1)">+</button></div></div>`}).join(""):`<div class="empty">O carrinho ainda está vazio.</div>`;
+ document.getElementById("total").textContent=fmt(entries.reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0));
+}
+function openCart(){document.getElementById("overlay").classList.add("open")}
+function closeCart(){document.getElementById("overlay").classList.remove("open")}
+function checkout(){
+ const entries=Object.entries(cart);if(!entries.length){alert("Adiciona pelo menos um serviço ao carrinho.");return}
+ const name=document.getElementById("customerName").value.trim();
+ const note=document.getElementById("customerNote").value.trim();
+ const total=entries.reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);
+ let msg="Olá, Ponto Digital AO! Quero solicitar este orçamento/encomenda:%0A";
+ entries.forEach(([id,q])=>{const p=products.find(x=>x.id==id);msg+=`%0A- ${p.name} x${q}: ${fmt(p.price*q)}`});
+ msg+=`%0A%0ATotal estimado: ${fmt(total)}`;
+ if(name)msg+=`%0ANome: ${encodeURIComponent(name)}`;
+ if(note)msg+=`%0ADetalhes: ${encodeURIComponent(note)}`;
+ msg+="%0A%0APor favor, confirmem disponibilidade, prazo e forma de pagamento.";
+ const phone=document.getElementById("contact").value;
+ window.open("https://wa.me/"+phone+"?text="+msg,"_blank","noopener");
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+renderFilters();renderProducts();updateCart();
+</script>
+</body>
+</html>
